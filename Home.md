@@ -6,12 +6,8 @@ Welcome to the official documentation for Arena Manager! This wiki is designed t
 
 1. [Introduction](#introduction)
 2. [Getting Started](#getting-started)
-3. [Features](#features)
-4. [Commands](#commands)
-5. [Configuration](#configuration)
-6. [Contribution Guidelines](#contribution-guidelines)
-7. [Support and Community](#support-and-community)
-8. [Changelog](#changelog)
+3. [Commands](#commands)
+4. [Support and Community](#support-and-community)
 
 ## Introduction
 
