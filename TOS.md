@@ -40,6 +40,6 @@ By using Arena Manager, you agree to comply with the following Terms of Service.
 
 ## 7. Contact
 
-If you have any questions or concerns regarding these Terms of Service, please contact us at [contact@arenamanager.net].
+If you have any questions or concerns regarding these Terms of Service, please contact us at [arenamanager.official@gmail.com].
 
 These Terms of Service were last updated on 2/12/2024.
