@@ -1,5 +1,4 @@
 
-Before using ArenaManager you must Read this and get some Idea about ArenaManager.
 
 ## How do I change the prefix ?
 
