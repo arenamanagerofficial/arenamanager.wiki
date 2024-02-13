@@ -1,4 +1,3 @@
-# Frequently Asked Question of ArenaManager!
 
 Before using ArenaManager you must Read this and get some Idea about ArenaManager.
 
