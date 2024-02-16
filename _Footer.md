@@ -1,1 +1,1 @@
-[Discord](https://discord.gg/Q52p7cuBHY) | [Tutorial](https://www.youtube.com/channel/UCWz4lgAYdd2SIPNqWd45GAg) | [Twitter](https://twitter.com/arenamanagerX) | [Youtube tutorial](https://www.youtube.com/watch?v=Yb1Uu9O2Dlo)
+[Discord](https://discord.gg/Q52p7cuBHY) | [Twitter](https://twitter.com/arenamanagerX) | [Youtube tutorial](https://www.youtube.com/watch?v=Yb1Uu9O2Dlo)
