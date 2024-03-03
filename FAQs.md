@@ -6,7 +6,7 @@ It's very easy to change the prefix for ArenaManager, First Mention ArenaManager
 
 For Example: 
 <div>
-<img src="https://github.com/arenamanagerofficial/arenamanager/assets/143020783/333266f8-2c32-4cc9-8c54-eadb9979be7e" alt="error 404" width="50%">
+<img src="https://github.com/arenamanagerofficial/arenamanager/assets/143020783/fef61ce6-7076-4e42-9bba-bcb58df56330" alt="error 404" width="50%">
 </div>
 
 
@@ -15,5 +15,5 @@ Then Enter the command given: `<current_prefix>prefix <new_prefix>` and the pref
 For Example: 
 
 <div>
-<img src="https://github.com/arenamanagerofficial/arenamanager/assets/143020783/4308282b-8b94-4797-b2d0-a37f5199fa8a" alt="error 404" width="50%"> 
+<img src="https://github.com/arenamanagerofficial/arenamanager/assets/143020783/8d5d1f5e-0760-4fd8-9b4d-7be466e195af" alt="error 404" width="50%"> 
 </div>
