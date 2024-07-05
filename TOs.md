@@ -34,12 +34,16 @@ By using Arena Manager, you agree to comply with the following Terms of Service.
 
 5.2 **Effect of Termination:** Upon termination, you must cease using the bot immediately. The provisions regarding limitations of liability and disclaimers will survive termination.
 
-## 6. Changes to Terms
+## 6. Data Storage
 
-6.1 **Modification:** Arena Manager developers may revise these Terms of Service at any time without notice. By continuing to use the bot after changes are made, you agree to be bound by the updated terms.
+6.1 **Message content:** Arena Manager will be storing message contents for correctly taking your registration and determining your team.
 
-## 7. Contact
+## 7. Changes to Terms
+
+7.1 **Modification:** Arena Manager developers may revise these Terms of Service at any time without notice. By continuing to use the bot after changes are made, you agree to be bound by the updated terms.
+
+## 8. Contact
 
 If you have any questions or concerns regarding these Terms of Service, please contact us at [arenamanager.official@gmail.com].
 
-These Terms of Service were last updated on 2/12/2024.
+These Terms of Service were last updated on 05/07/2024.
